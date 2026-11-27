@@ -1,0 +1,190 @@
+{
+  "version": 1,
+  "slots": [
+    {
+      "id": "hero",
+      "label": "Hero photo",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [
+        600
+      ],
+      "captions": []
+    },
+    {
+      "id": "photo-1",
+      "label": "Gallery photo 1",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [
+        600
+      ],
+      "captions": [
+        {
+          "id": "plate",
+          "label": "Caption",
+          "max": 80
+        }
+      ]
+    },
+    {
+      "id": "photo-2",
+      "label": "Gallery photo 2",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [
+        600
+      ],
+      "captions": [
+        {
+          "id": "plate",
+          "label": "Caption",
+          "max": 80
+        }
+      ]
+    },
+    {
+      "id": "photo-3",
+      "label": "Gallery photo 3",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [
+        600
+      ],
+      "captions": [
+        {
+          "id": "plate",
+          "label": "Caption",
+          "max": 80
+        }
+      ]
+    },
+    {
+      "id": "photo-4",
+      "label": "Gallery photo 4",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [
+        600
+      ],
+      "captions": [
+        {
+          "id": "plate",
+          "label": "Caption",
+          "max": 80
+        }
+      ]
+    },
+    {
+      "id": "photo-5",
+      "label": "Gallery photo 5",
+      "kind": "image",
+      "orientation": "portrait",
+      "variants": [
+        600
+      ],
+      "captions": [
+        {
+          "id": "plate",
+          "label": "Caption",
+          "max": 80
+        }
+      ]
+    },
+    {
+      "id": "feat-1",
+      "label": "Featured poster 1",
+      "kind": "poster",
+      "orientation": "portrait",
+      "variants": [],
+      "captions": [
+        {
+          "id": "title",
+          "label": "Title",
+          "max": 120
+        },
+        {
+          "id": "role",
+          "label": "Role line",
+          "max": 160
+        }
+      ]
+    },
+    {
+      "id": "feat-2",
+      "label": "Featured poster 2",
+      "kind": "poster",
+      "orientation": "portrait",
+      "variants": [],
+      "captions": [
+        {
+          "id": "title",
+          "label": "Title",
+          "max": 120
+        },
+        {
+          "id": "role",
+          "label": "Role line",
+          "max": 160
+        }
+      ]
+    },
+    {
+      "id": "feat-3",
+      "label": "Featured poster 3",
+      "kind": "poster",
+      "orientation": "portrait",
+      "variants": [],
+      "captions": [
+        {
+          "id": "title",
+          "label": "Title",
+          "max": 120
+        },
+        {
+          "id": "role",
+          "label": "Role line",
+          "max": 160
+        }
+      ]
+    },
+    {
+      "id": "reel-demo",
+      "label": "Demo reel",
+      "kind": "video",
+      "orientation": "landscape",
+      "variants": [],
+      "captions": []
+    },
+    {
+      "id": "reel-vertical",
+      "label": "Vertical reel",
+      "kind": "video",
+      "orientation": "portrait",
+      "variants": [],
+      "captions": []
+    }
+  ],
+  "credits": {
+    "fields": [
+      {
+        "id": "title",
+        "label": "Title"
+      },
+      {
+        "id": "role",
+        "label": "Role (character)"
+      },
+      {
+        "id": "detail",
+        "label": "Role type · Director"
+      }
+    ],
+    "heading": "<h3>{heading}</h3>",
+    "row": "<div class=\"credit\"><b>{title}</b><i>{role}{#detail} &middot; {detail}{/detail}</i></div>",
+    "group": "<div class=\"credit-keep\">{heading}{first}</div>{rest}",
+    "columns": null,
+    "column": null,
+    "joiner": "\n        "
+  }
+}

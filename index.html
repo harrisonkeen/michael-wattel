@@ -386,7 +386,7 @@
 
 <header class="hero" id="top">
   <svg class="veins" aria-hidden="true"></svg>
-  <div class="hero-photo"><img src="assets/photos/tank-hips.webp" srcset="assets/photos/tank-hips-600.webp 600w, assets/photos/tank-hips.webp 1200w" sizes="(max-width: 760px) 100vw, 67vh" alt="Michael Wattel" width="1200" height="1800" fetchpriority="high"></div>
+  <div class="hero-photo"><img data-edit="hero" src="assets/photos/tank-hips.webp" srcset="assets/photos/tank-hips-600.webp 600w, assets/photos/tank-hips.webp 1200w" sizes="(max-width: 760px) 100vw, 67vh" alt="Michael Wattel" width="1200" height="1800" fetchpriority="high"></div>
   <h1 class="name display">
     <span class="line"><span class="layer">Michael</span><span class="layer shine" aria-hidden="true">Michael</span></span>
     <span class="line crack"><span class="layer top">Wattel</span><span class="layer bot" aria-hidden="true">Wattel</span><span class="layer seam-fill" aria-hidden="true">Wattel</span><span class="layer shine" aria-hidden="true">Wattel</span></span>
@@ -402,7 +402,7 @@
     <div class="wrap reel-body">
       <div class="reel-frame">
         <div class="reel-video">
-          <video id="player" playsinline preload="none" disablepictureinpicture poster="assets/video/demo-poster.webp" src="assets/video/demo-reel.mp4"></video>
+          <video id="player" data-edit="reel-demo" playsinline preload="none" disablepictureinpicture poster="assets/video/demo-poster.webp" src="assets/video/demo-reel.mp4"></video>
           <button class="reel-start" type="button" aria-label="Play"><span><svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0 L10 6 L0 12 Z" fill="currentColor"/></svg></span></button>
           <div class="hud">
             <button class="hud-play" type="button" aria-label="Play or pause"><svg class="i-play" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5 L14 8 L3 14.5 Z" fill="currentColor"/></svg><svg class="i-pause" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5h3.5v13H3zM9.5 1.5H13v13H9.5z" fill="currentColor"/></svg></button>
@@ -416,17 +416,17 @@
       <div class="reel-copy">
         <div class="sec-head"><h2 class="display" id="reel-title">Reels</h2></div>
         <div class="picker">
-          <button class="pick" type="button" data-pick="demo" aria-pressed="true">
+          <button class="pick" type="button" data-pick="demo" aria-pressed="true" data-edit="reel-demo" src="assets/video/demo-reel.mp4" data-edit-poster="reel-demo" poster="assets/video/demo-poster.webp" data-dur="226">
             <span class="badge"><span class="sel">Selected</span><span class="now">Now playing</span></span>
             <span class="ico"><svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0 L10 6 L0 12 Z" fill="currentColor"/></svg></span>
             <span><b>Demo reel</b><small>Film &amp; television scenes</small></span>
-            <time>3:46</time>
+            <time data-edit-dur="reel-demo">3:46</time>
           </button>
-          <button class="pick" type="button" data-pick="vertical" aria-pressed="false">
+          <button class="pick" type="button" data-pick="vertical" aria-pressed="false" data-edit="reel-vertical" src="assets/video/vertical-reel.mp4" data-edit-poster="reel-vertical" poster="assets/video/vertical-poster.webp" data-dur="120">
             <span class="badge"><span class="sel">Selected</span><span class="now">Now playing</span></span>
             <span class="ico"><svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0 L10 6 L0 12 Z" fill="currentColor"/></svg></span>
             <span><b>Vertical reel</b><small>Vertical drama scenes</small></span>
-            <time>2:00</time>
+            <time data-edit-dur="reel-vertical">2:00</time>
           </button>
         </div>
       </div>
@@ -434,9 +434,9 @@
     <div class="wrap featured" id="featured" aria-labelledby="featured-title">
       <div class="sec-head"><h2 class="display" id="featured-title">Featured</h2></div>
       <div class="feat-grid">
-        <a class="feat-card" href="https://www.imdb.com/title/tt39465598/" target="_blank" rel="noopener"><span class="poster"><img src="assets/featured/vampire-prince.jpg" alt="The Vampire Prince&rsquo;s Bride poster" loading="lazy"></span><b>The Vampire Prince&rsquo;s Bride</b><small>Alaric Martin &middot; Supporting lead &middot; 2026</small><span class="imdb">IMDb &#8599;</span></a>
-        <a class="feat-card" href="https://www.imdb.com/title/tt39423238/" target="_blank" rel="noopener"><span class="poster"><img src="assets/featured/rot-in-hell.webp" alt="Rot in Hell, Dear Ex-Husband poster" loading="lazy"></span><b>Rot in Hell, Dear Ex-Husband</b><small>Craig &middot; Lead &middot; 2026</small><span class="imdb">IMDb &#8599;</span></a>
-        <a class="feat-card" href="https://www.imdb.com/title/tt38474755/" target="_blank" rel="noopener"><span class="poster"><img src="assets/featured/mafia-boss.jpg" alt="Mafia Boss Owns My Body poster" loading="lazy"></span><b>Mafia Boss Owns My Body</b><small>Eric &middot; Lead &middot; 2025</small><span class="imdb">IMDb &#8599;</span></a>
+        <a class="feat-card" data-edit-link="feat-1" href="https://www.imdb.com/title/tt39465598/" target="_blank" rel="noopener"><span class="poster"><img data-edit="feat-1" src="assets/featured/vampire-prince.jpg" alt="The Vampire Prince&rsquo;s Bride poster" loading="lazy"></span><b data-edit-text="feat-1.title">The Vampire Prince’s Bride</b><small data-edit-text="feat-1.role">Alaric Martin · Supporting lead · 2026</small><span class="imdb">IMDb &#8599;</span></a>
+        <a class="feat-card" data-edit-link="feat-2" href="https://www.imdb.com/title/tt39423238/" target="_blank" rel="noopener"><span class="poster"><img data-edit="feat-2" src="assets/featured/rot-in-hell.webp" alt="Rot in Hell, Dear Ex-Husband poster" loading="lazy"></span><b data-edit-text="feat-2.title">Rot in Hell, Dear Ex-Husband</b><small data-edit-text="feat-2.role">Craig · Lead · 2026</small><span class="imdb">IMDb &#8599;</span></a>
+        <a class="feat-card" data-edit-link="feat-3" href="https://www.imdb.com/title/tt38474755/" target="_blank" rel="noopener"><span class="poster"><img data-edit="feat-3" src="assets/featured/mafia-boss.jpg" alt="Mafia Boss Owns My Body poster" loading="lazy"></span><b data-edit-text="feat-3.title">Mafia Boss Owns My Body</b><small data-edit-text="feat-3.role">Eric · Lead · 2025</small><span class="imdb">IMDb &#8599;</span></a>
       </div>
     </div>
   </section>
@@ -448,11 +448,11 @@
     <div class="wrap">
       <div class="sec-head"><h2 class="display" id="photos-title">Photos</h2></div>
       <div class="wall">
-        <figure class="hang" style="margin:0"><button class="frame"><span class="crop gb"><img src="assets/photos/bomber-smile.webp" srcset="assets/photos/bomber-smile-600.webp 600w, assets/photos/bomber-smile.webp 1200w" sizes="(max-width: 760px) 92vw, (min-width: 1400px) 620px, 44vw" decoding="async" alt="Smiling, in a tan bomber jacket" loading="lazy" width="1200" height="1800"></span></button><span class="plate">The Golden Boy</span></figure>
-        <figure class="hang" style="margin:0"><button class="frame"><img src="assets/photos/navy-blazer.webp" srcset="assets/photos/navy-blazer-600.webp 600w, assets/photos/navy-blazer.webp 1200w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 290px, 21vw" decoding="async" alt="Navy blazer over a black tee" loading="lazy" width="1200" height="1800"></button><span class="plate">The Heir</span></figure>
-        <figure class="hang" style="margin:0"><button class="frame"><img src="assets/photos/tank-clasp.webp" srcset="assets/photos/tank-clasp-600.webp 600w, assets/photos/tank-clasp.webp 1200w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 290px, 21vw" decoding="async" alt="Black tank top, hands clasped" loading="lazy" width="1200" height="1800"></button><span class="plate">The Contender</span></figure>
-        <figure class="hang" style="margin:0"><button class="frame"><img src="assets/photos/navy-shirt.webp" srcset="assets/photos/navy-shirt-600.webp 600w, assets/photos/navy-shirt.webp 1200w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 290px, 21vw" decoding="async" alt="Headshot in a navy shirt" loading="lazy" width="1200" height="1800"></button><span class="plate">The Son</span></figure>
-        <figure class="hang" style="margin:0"><button class="frame"><img src="assets/photos/tank-hips.webp" srcset="assets/photos/tank-hips-600.webp 600w, assets/photos/tank-hips.webp 1200w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 290px, 21vw" decoding="async" alt="Black tank top, hands on hips" loading="lazy" width="1200" height="1800"></button><span class="plate">The Rival</span></figure>
+        <figure class="hang" style="margin:0"><button class="frame"><span class="crop gb"><img data-edit="photo-1" src="assets/photos/bomber-smile.webp" srcset="assets/photos/bomber-smile-600.webp 600w, assets/photos/bomber-smile.webp 1200w" sizes="(max-width: 760px) 92vw, (min-width: 1400px) 620px, 44vw" decoding="async" alt="Smiling, in a tan bomber jacket" loading="lazy" width="1200" height="1800"></span></button><span class="plate" data-edit-text="photo-1.plate">The Golden Boy</span></figure>
+        <figure class="hang" style="margin:0"><button class="frame"><img data-edit="photo-2" src="assets/photos/navy-blazer.webp" srcset="assets/photos/navy-blazer-600.webp 600w, assets/photos/navy-blazer.webp 1200w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 290px, 21vw" decoding="async" alt="Navy blazer over a black tee" loading="lazy" width="1200" height="1800"></button><span class="plate" data-edit-text="photo-2.plate">The Heir</span></figure>
+        <figure class="hang" style="margin:0"><button class="frame"><img data-edit="photo-3" src="assets/photos/tank-clasp.webp" srcset="assets/photos/tank-clasp-600.webp 600w, assets/photos/tank-clasp.webp 1200w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 290px, 21vw" decoding="async" alt="Black tank top, hands clasped" loading="lazy" width="1200" height="1800"></button><span class="plate" data-edit-text="photo-3.plate">The Contender</span></figure>
+        <figure class="hang" style="margin:0"><button class="frame"><img data-edit="photo-4" src="assets/photos/navy-shirt.webp" srcset="assets/photos/navy-shirt-600.webp 600w, assets/photos/navy-shirt.webp 1200w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 290px, 21vw" decoding="async" alt="Headshot in a navy shirt" loading="lazy" width="1200" height="1800"></button><span class="plate" data-edit-text="photo-4.plate">The Son</span></figure>
+        <figure class="hang" style="margin:0"><button class="frame"><img data-edit="photo-5" src="assets/photos/tank-hips.webp" srcset="assets/photos/tank-hips-600.webp 600w, assets/photos/tank-hips.webp 1200w" sizes="(max-width: 760px) 46vw, (min-width: 1400px) 290px, 21vw" decoding="async" alt="Black tank top, hands on hips" loading="lazy" width="1200" height="1800"></button><span class="plate" data-edit-text="photo-5.plate">The Rival</span></figure>
       </div>
     </div>
   </section>
@@ -462,33 +462,33 @@
   <section class="credits-sec" id="credits" aria-labelledby="credits-title">
     <div class="wrap">
       <div class="sec-head"><h2 class="display" id="credits-title">Credits</h2></div>
-      <div class="credits">
-        <div class="credit-keep"><h3>Vertical drama</h3><div class="credit"><b>Miss Fortune</b><i>Ivan &middot; Supporting lead &middot; Dir. Gabriel Caste</i></div></div>
-        <div class="credit"><b>The Vampire Prince&rsquo;s Bride</b><i>Alaric Martin &middot; Supporting lead &middot; Dir. Aries Ceta, Amy Yao</i></div>
-        <div class="credit"><b>Rot in Hell, Ex-Husband</b><i>Craig &middot; Lead &middot; Dir. Eric Zhang</i></div>
-        <div class="credit"><b>Mafia Boss Owns My Body</b><i>Eric &middot; Lead &middot; Dir. Alan Pat</i></div>
-        <div class="credit"><b>Be My Heart, Be His Eyes</b><i>Ethan / Tim &middot; Lead &middot; Dir. Sijing Yang</i></div>
-        <div class="credit"><b>Untouchable Alpha&rsquo;s Heartbeat</b><i>Marcus &middot; Principal lead &middot; Dir. Angela Wong</i></div>
-        <div class="credit"><b>My Three Knights</b><i>Edward &middot; Supporting lead &middot; Dir. Shu Zhu</i></div>
-        <div class="credit"><b>The Love Visa</b><i>Ryder &middot; Supporting lead &middot; Dir. Dom Cutrupi</i></div>
-        <div class="credit"><b>Desires Die Hard</b><i>Jake &middot; Supporting lead &middot; Dir. Amy Yao</i></div>
-        <div class="credit"><b>The Divorced Navy Queen Awakens</b><i>Victor &middot; Supporting lead &middot; Dir. Eric Zhang</i></div>
-        <div class="credit"><b>Dumped by a Cheater, Spoiled by a Millionaire</b><i>Mark &middot; Supporting lead &middot; Dir. Shu Zhu</i></div>
-        <div class="credit"><b>By the Time She Knew</b><i>Miles Keaton &middot; Supporting lead &middot; Dir. Kunlin</i></div>
-        <div class="credit"><b>Mom&rsquo;s Rich, Dad&rsquo;s a Bust</b><i>Alistair Sinclair &middot; Supporting lead &middot; Dir. Eric Zhang</i></div>
-        <div class="credit"><b>The Royal Bride&rsquo;s Biggest Mistake</b><i>Conner &middot; Supporting lead &middot; Dir. Alan Pat</i></div>
-        <div class="credit"><b>The Sound of Tears</b><i>Chad &middot; Supporting lead &middot; Dir. Simeon Hu</i></div>
-        <div class="credit"><b>The 50-Year-Old Housekeeper</b><i>Andrew &middot; Principal &middot; Dir. Dom Cutrupi</i></div>
-        <div class="credit"><b>Crashing Into My Magnate Ex</b><i>Colin &middot; Principal &middot; Dir. Dom Cutrupi</i></div>
-        <div class="credit"><b>100 Goodbyes</b><i>Marcus &middot; Principal &middot; Dir. Leo Max</i></div>
-        <div class="credit"><b>Twilight Love</b><i>Raymond &middot; Supporting &middot; Dir. Shu Zhu</i></div>
-        <div class="credit"><b>Love Lies Ultimatums</b><i>Jordon &middot; Supporting &middot; Dir. Brianna Nord-Stewart</i></div>
-        <div class="credit"><b>Tame Me, My Lord</b><i>Jake &middot; Supporting &middot; Dir. Noah Penner</i></div>
-        <div class="credit"><b>In Love with My Evil Stepbrother</b><i>Ryan &middot; Supporting &middot; Dir. Leo Max</i></div>
-        <div class="credit-keep"><h3>Film &amp; television</h3><div class="credit"><b>Carcass</b><i>Alex &middot; Principal &middot; Dir. Taylor Stezinar</i></div></div>
-        <div class="credit"><b>Live and on Air</b><i>Michael &middot; Principal &middot; Dir. Brandon Taylor</i></div>
-        <div class="credit"><b>Luxurious Life</b><i>Rex &middot; Principal &middot; Dir. James Summer</i></div>
-        <div class="credit"><b>Viewer Syndrome</b><i>Ezra / Clone &middot; Principal &middot; Dir. Shanithini B</i></div>
+      <div class="credits" data-edit-credits>
+        <div class="credit-keep"><h3>Vertical drama</h3><div class="credit"><b>Miss Fortune</b><i>Ivan &middot; Supporting lead · Dir. Gabriel Caste</i></div></div>
+        <div class="credit"><b>The Vampire Prince’s Bride</b><i>Alaric Martin &middot; Supporting lead · Dir. Aries Ceta, Amy Yao</i></div>
+        <div class="credit"><b>Rot in Hell, Ex-Husband</b><i>Craig &middot; Lead · Dir. Eric Zhang</i></div>
+        <div class="credit"><b>Mafia Boss Owns My Body</b><i>Eric &middot; Lead · Dir. Alan Pat</i></div>
+        <div class="credit"><b>Be My Heart, Be His Eyes</b><i>Ethan / Tim &middot; Lead · Dir. Sijing Yang</i></div>
+        <div class="credit"><b>Untouchable Alpha’s Heartbeat</b><i>Marcus &middot; Principal lead · Dir. Angela Wong</i></div>
+        <div class="credit"><b>My Three Knights</b><i>Edward &middot; Supporting lead · Dir. Shu Zhu</i></div>
+        <div class="credit"><b>The Love Visa</b><i>Ryder &middot; Supporting lead · Dir. Dom Cutrupi</i></div>
+        <div class="credit"><b>Desires Die Hard</b><i>Jake &middot; Supporting lead · Dir. Amy Yao</i></div>
+        <div class="credit"><b>The Divorced Navy Queen Awakens</b><i>Victor &middot; Supporting lead · Dir. Eric Zhang</i></div>
+        <div class="credit"><b>Dumped by a Cheater, Spoiled by a Millionaire</b><i>Mark &middot; Supporting lead · Dir. Shu Zhu</i></div>
+        <div class="credit"><b>By the Time She Knew</b><i>Miles Keaton &middot; Supporting lead · Dir. Kunlin</i></div>
+        <div class="credit"><b>Mom’s Rich, Dad’s a Bust</b><i>Alistair Sinclair &middot; Supporting lead · Dir. Eric Zhang</i></div>
+        <div class="credit"><b>The Royal Bride’s Biggest Mistake</b><i>Conner &middot; Supporting lead · Dir. Alan Pat</i></div>
+        <div class="credit"><b>The Sound of Tears</b><i>Chad &middot; Supporting lead · Dir. Simeon Hu</i></div>
+        <div class="credit"><b>The 50-Year-Old Housekeeper</b><i>Andrew &middot; Principal · Dir. Dom Cutrupi</i></div>
+        <div class="credit"><b>Crashing Into My Magnate Ex</b><i>Colin &middot; Principal · Dir. Dom Cutrupi</i></div>
+        <div class="credit"><b>100 Goodbyes</b><i>Marcus &middot; Principal · Dir. Leo Max</i></div>
+        <div class="credit"><b>Twilight Love</b><i>Raymond &middot; Supporting · Dir. Shu Zhu</i></div>
+        <div class="credit"><b>Love Lies Ultimatums</b><i>Jordon &middot; Supporting · Dir. Brianna Nord-Stewart</i></div>
+        <div class="credit"><b>Tame Me, My Lord</b><i>Jake &middot; Supporting · Dir. Noah Penner</i></div>
+        <div class="credit"><b>In Love with My Evil Stepbrother</b><i>Ryan &middot; Supporting · Dir. Leo Max</i></div>
+        <div class="credit-keep"><h3>Film &amp; television</h3><div class="credit"><b>Carcass</b><i>Alex &middot; Principal · Dir. Taylor Stezinar</i></div></div>
+        <div class="credit"><b>Live and on Air</b><i>Michael &middot; Principal · Dir. Brandon Taylor</i></div>
+        <div class="credit"><b>Luxurious Life</b><i>Rex &middot; Principal · Dir. James Summer</i></div>
+        <div class="credit"><b>Viewer Syndrome</b><i>Ezra / Clone &middot; Principal · Dir. Shanithini B</i></div>
         <div class="credit-keep"><h3>Commercial</h3><div class="credit"><b>Gillette</b><i>The Deal Maker &middot; Dir. Joseph Kahn</i></div></div>
       </div>
     </div>
@@ -764,10 +764,12 @@
   seams.forEach(s => seamIO.observe(s));
 
   // ---------- Reels: one gilt frame that reshapes to each video ----------
-  const VIDEOS = {
-    demo: { src: 'assets/video/demo-reel.mp4', poster: 'assets/video/demo-poster.webp', dur: 226, label: 'Play the demo reel' },
-    vertical: { src: 'assets/video/vertical-reel.mp4', poster: 'assets/video/vertical-poster.webp', dur: 120, label: 'Play the vertical reel' },
-  };
+  // src / poster / length live on the picker buttons (data-edit tags) so the site editor can swap a reel.
+  const VIDEOS = { demo: { label: 'Play the demo reel' }, vertical: { label: 'Play the vertical reel' } };
+  for (const [k, v] of Object.entries(VIDEOS)) {
+    const p = document.querySelector(`.pick[data-pick="${k}"]`);
+    Object.assign(v, { src: p.getAttribute('src'), poster: p.getAttribute('poster'), dur: +p.dataset.dur });
+  }
   const player = document.getElementById('player'), reel = document.getElementById('reel'), box = reel.querySelector('.reel-video');
   const seek = reel.querySelector('.hud-seek'), clock = reel.querySelector('.hud-time'), startBtn = reel.querySelector('.reel-start');
   const mmss = t => `${Math.floor(t / 60)}:${String(Math.floor(t % 60)).padStart(2, '0')}`;

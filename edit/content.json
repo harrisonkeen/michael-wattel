@@ -1,0 +1,336 @@
+{
+  "version": 1,
+  "slots": {
+    "hero": {
+      "src": "assets/photos/tank-hips.webp",
+      "srcset": [
+        [
+          "assets/photos/tank-hips-600.webp",
+          600
+        ],
+        [
+          "assets/photos/tank-hips.webp",
+          1200
+        ]
+      ],
+      "width": 1200,
+      "height": 1800,
+      "alt": "Michael Wattel",
+      "captions": {},
+      "poster": null,
+      "link": null
+    },
+    "photo-1": {
+      "src": "assets/photos/bomber-smile.webp",
+      "srcset": [
+        [
+          "assets/photos/bomber-smile-600.webp",
+          600
+        ],
+        [
+          "assets/photos/bomber-smile.webp",
+          1200
+        ]
+      ],
+      "width": 1200,
+      "height": 1800,
+      "alt": "Smiling, in a tan bomber jacket",
+      "captions": {
+        "plate": "The Golden Boy"
+      },
+      "poster": null,
+      "link": null
+    },
+    "photo-2": {
+      "src": "assets/photos/navy-blazer.webp",
+      "srcset": [
+        [
+          "assets/photos/navy-blazer-600.webp",
+          600
+        ],
+        [
+          "assets/photos/navy-blazer.webp",
+          1200
+        ]
+      ],
+      "width": 1200,
+      "height": 1800,
+      "alt": "Navy blazer over a black tee",
+      "captions": {
+        "plate": "The Heir"
+      },
+      "poster": null,
+      "link": null
+    },
+    "photo-3": {
+      "src": "assets/photos/tank-clasp.webp",
+      "srcset": [
+        [
+          "assets/photos/tank-clasp-600.webp",
+          600
+        ],
+        [
+          "assets/photos/tank-clasp.webp",
+          1200
+        ]
+      ],
+      "width": 1200,
+      "height": 1800,
+      "alt": "Black tank top, hands clasped",
+      "captions": {
+        "plate": "The Contender"
+      },
+      "poster": null,
+      "link": null
+    },
+    "photo-4": {
+      "src": "assets/photos/navy-shirt.webp",
+      "srcset": [
+        [
+          "assets/photos/navy-shirt-600.webp",
+          600
+        ],
+        [
+          "assets/photos/navy-shirt.webp",
+          1200
+        ]
+      ],
+      "width": 1200,
+      "height": 1800,
+      "alt": "Headshot in a navy shirt",
+      "captions": {
+        "plate": "The Son"
+      },
+      "poster": null,
+      "link": null
+    },
+    "photo-5": {
+      "src": "assets/photos/tank-hips.webp",
+      "srcset": [
+        [
+          "assets/photos/tank-hips-600.webp",
+          600
+        ],
+        [
+          "assets/photos/tank-hips.webp",
+          1200
+        ]
+      ],
+      "width": 1200,
+      "height": 1800,
+      "alt": "Black tank top, hands on hips",
+      "captions": {
+        "plate": "The Rival"
+      },
+      "poster": null,
+      "link": null
+    },
+    "feat-1": {
+      "src": "assets/featured/vampire-prince.jpg",
+      "srcset": [],
+      "alt": "The Vampire Prince’s Bride poster",
+      "captions": {
+        "title": "The Vampire Prince’s Bride",
+        "role": "Alaric Martin · Supporting lead · 2026"
+      },
+      "poster": null,
+      "link": "https://www.imdb.com/title/tt39465598/"
+    },
+    "feat-2": {
+      "src": "assets/featured/rot-in-hell.webp",
+      "srcset": [],
+      "alt": "Rot in Hell, Dear Ex-Husband poster",
+      "captions": {
+        "title": "Rot in Hell, Dear Ex-Husband",
+        "role": "Craig · Lead · 2026"
+      },
+      "poster": null,
+      "link": "https://www.imdb.com/title/tt39423238/"
+    },
+    "feat-3": {
+      "src": "assets/featured/mafia-boss.jpg",
+      "srcset": [],
+      "alt": "Mafia Boss Owns My Body poster",
+      "captions": {
+        "title": "Mafia Boss Owns My Body",
+        "role": "Eric · Lead · 2025"
+      },
+      "poster": null,
+      "link": "https://www.imdb.com/title/tt38474755/"
+    },
+    "reel-demo": {
+      "src": "assets/video/demo-reel.mp4",
+      "srcset": [],
+      "poster": {
+        "src": "assets/video/demo-poster.webp",
+        "srcset": []
+      },
+      "duration": 226,
+      "captions": {},
+      "link": null
+    },
+    "reel-vertical": {
+      "src": "assets/video/vertical-reel.mp4",
+      "srcset": [],
+      "poster": {
+        "src": "assets/video/vertical-poster.webp",
+        "srcset": []
+      },
+      "duration": 120,
+      "captions": {},
+      "link": null
+    }
+  },
+  "credits": [
+    {
+      "heading": "Vertical drama",
+      "rows": [
+        {
+          "title": "Miss Fortune",
+          "role": "Ivan",
+          "detail": "Supporting lead · Dir. Gabriel Caste"
+        },
+        {
+          "title": "The Vampire Prince’s Bride",
+          "role": "Alaric Martin",
+          "detail": "Supporting lead · Dir. Aries Ceta, Amy Yao"
+        },
+        {
+          "title": "Rot in Hell, Ex-Husband",
+          "role": "Craig",
+          "detail": "Lead · Dir. Eric Zhang"
+        },
+        {
+          "title": "Mafia Boss Owns My Body",
+          "role": "Eric",
+          "detail": "Lead · Dir. Alan Pat"
+        },
+        {
+          "title": "Be My Heart, Be His Eyes",
+          "role": "Ethan / Tim",
+          "detail": "Lead · Dir. Sijing Yang"
+        },
+        {
+          "title": "Untouchable Alpha’s Heartbeat",
+          "role": "Marcus",
+          "detail": "Principal lead · Dir. Angela Wong"
+        },
+        {
+          "title": "My Three Knights",
+          "role": "Edward",
+          "detail": "Supporting lead · Dir. Shu Zhu"
+        },
+        {
+          "title": "The Love Visa",
+          "role": "Ryder",
+          "detail": "Supporting lead · Dir. Dom Cutrupi"
+        },
+        {
+          "title": "Desires Die Hard",
+          "role": "Jake",
+          "detail": "Supporting lead · Dir. Amy Yao"
+        },
+        {
+          "title": "The Divorced Navy Queen Awakens",
+          "role": "Victor",
+          "detail": "Supporting lead · Dir. Eric Zhang"
+        },
+        {
+          "title": "Dumped by a Cheater, Spoiled by a Millionaire",
+          "role": "Mark",
+          "detail": "Supporting lead · Dir. Shu Zhu"
+        },
+        {
+          "title": "By the Time She Knew",
+          "role": "Miles Keaton",
+          "detail": "Supporting lead · Dir. Kunlin"
+        },
+        {
+          "title": "Mom’s Rich, Dad’s a Bust",
+          "role": "Alistair Sinclair",
+          "detail": "Supporting lead · Dir. Eric Zhang"
+        },
+        {
+          "title": "The Royal Bride’s Biggest Mistake",
+          "role": "Conner",
+          "detail": "Supporting lead · Dir. Alan Pat"
+        },
+        {
+          "title": "The Sound of Tears",
+          "role": "Chad",
+          "detail": "Supporting lead · Dir. Simeon Hu"
+        },
+        {
+          "title": "The 50-Year-Old Housekeeper",
+          "role": "Andrew",
+          "detail": "Principal · Dir. Dom Cutrupi"
+        },
+        {
+          "title": "Crashing Into My Magnate Ex",
+          "role": "Colin",
+          "detail": "Principal · Dir. Dom Cutrupi"
+        },
+        {
+          "title": "100 Goodbyes",
+          "role": "Marcus",
+          "detail": "Principal · Dir. Leo Max"
+        },
+        {
+          "title": "Twilight Love",
+          "role": "Raymond",
+          "detail": "Supporting · Dir. Shu Zhu"
+        },
+        {
+          "title": "Love Lies Ultimatums",
+          "role": "Jordon",
+          "detail": "Supporting · Dir. Brianna Nord-Stewart"
+        },
+        {
+          "title": "Tame Me, My Lord",
+          "role": "Jake",
+          "detail": "Supporting · Dir. Noah Penner"
+        },
+        {
+          "title": "In Love with My Evil Stepbrother",
+          "role": "Ryan",
+          "detail": "Supporting · Dir. Leo Max"
+        }
+      ]
+    },
+    {
+      "heading": "Film & television",
+      "rows": [
+        {
+          "title": "Carcass",
+          "role": "Alex",
+          "detail": "Principal · Dir. Taylor Stezinar"
+        },
+        {
+          "title": "Live and on Air",
+          "role": "Michael",
+          "detail": "Principal · Dir. Brandon Taylor"
+        },
+        {
+          "title": "Luxurious Life",
+          "role": "Rex",
+          "detail": "Principal · Dir. James Summer"
+        },
+        {
+          "title": "Viewer Syndrome",
+          "role": "Ezra / Clone",
+          "detail": "Principal · Dir. Shanithini B"
+        }
+      ]
+    },
+    {
+      "heading": "Commercial",
+      "rows": [
+        {
+          "title": "Gillette",
+          "role": "The Deal Maker",
+          "detail": "Dir. Joseph Kahn"
+        }
+      ]
+    }
+  ]
+}
